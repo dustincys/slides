@@ -20,3 +20,8 @@ node_modules/
 */tmp/**
 */node_modules/
 */.sass-cache
+__pycache__/
+*.pyc
+_preview/
+test-results/
+playwright-report/

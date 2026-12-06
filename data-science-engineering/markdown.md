@@ -2,9 +2,9 @@
 
 初砚硕
 
-[![招生](https://img.shields.io/badge/招生-进行中-green.svg)](https://dustincys.github.io/cn/2025/03/jobad/)
+[![招生](https://media.yanshuo.site/2026-12/img-86a16d1316be2079c4b43986ac2c03f679da2edf6193049268215b1bb3698624.png)](https://dustincys.github.io/cn/2025/03/jobad/)
 
-[<i class="fa-solid fa-house fa-2xs"></i>](https://yanshuo.site)
+[<i class="fa-solid fa-house fa-2xs"></i>](https://dustincys.github.io)
 [<i class="fa-brands fa-github fa-2xs"></i>](https://github.com/dustincys/)
 [<i class="fa-brands fa-twitter fa-2xs"></i>](https://twitter.com/dustin13316197)
 [<i class="fa-brands fa-weibo fa-2xs"></i>](https://www.weibo.com/chuyanshuo)
@@ -13,16 +13,16 @@
 
 
 ## 如何高效、快速完成项目
-![run](https://cdn.jsdelivr.net/gh/dustincys/slides@images/134233agtww9t4sl9wg5ut.jpg)
+![run](https://media.yanshuo.site/2026-12/img-15a8b18f8e22e66e38eb6000f4644c142e8a9c28f005df1dd8643c57c1d8a43f.jpg)
 
 
 ### 故事是怎么形成的
-![idea](https://cdn.jsdelivr.net/gh/dustincys/slides@images/1342287r3v4r7aalavrcor.png)
+![idea](https://media.yanshuo.site/2026-12/img-e0edc6b24a21d2d73734d47abb2827e14d7079ae88efe87755ad36c5e38c5c3e.png)
 
 
 
 ## 数据科学常见工程问题
-![刀耕火种](https://cdn.jsdelivr.net/gh/dustincys/slides@images/daogenghuozhong.jpeg)
+![刀耕火种](https://media.yanshuo.site/2026-12/img-32448ac65eca61edc77c448e457bb956dd48a3b5c3170537dd8a0b4bb0b80950.jpg)
 
 
 ### “刀耕火种”式数据分析
@@ -32,10 +32,10 @@
 
 
 ## 数据备份
-<img src="https://cdn.jsdelivr.net/gh/dustincys/slides@images/data_backup.png"  style="height: 300px !important;" >
+<img src="https://media.yanshuo.site/2026-12/img-db6df6e4dc94a88d60ec5c4915e603b505c6555f3b53b95a8cd4a7d28fa96d25.jpg"  style="height: 300px !important;" >
 
 数据科学杂谈之四--数据存档：
-https://yanshuo.site/cn/2022/07/datascience/
+https://dustincys.github.io/cn/2022/07/datascience/
 
 
 ### 数据备份内容
@@ -59,10 +59,10 @@ map ,vmd5 shell -f cat check_md5sum.txt | awk '{s[$2]++};END{for(i in s) print i
 
 
 ## 代码备份
-<img src="https://cdn.jsdelivr.net/gh/dustincys/slides@master/code_backup.png" style="height: 300px !important;" >
+<img src="https://media.yanshuo.site/2026-12/img-6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8.jpg" style="height: 300px !important;" >
 
 数据科学杂谈之六--自动备份：
-https://yanshuo.site/cn/2022/12/datascience2/
+https://dustincys.github.io/cn/2022/12/datascience2/
 
 
 ### 服务器端备份脚本
@@ -111,10 +111,10 @@ scp your.server.domain:/path/to/cnofigs.zip /path/to/local/folder
 
 
 ## 工程架构
-<img src="https://cdn.jsdelivr.net/gh/dustincys/cn@assets/scheme_of_path.png" style="height: 300px !important;" >
+<img src="https://media.yanshuo.site/2026-11/img-f01581d9dfcd683ddcb5083c8e9a21350633bb4166a1afe83a7a5ae5f7d1e870.png" style="height: 300px !important;" >
 
 数据科学杂谈之一--工程架构：
-https://yanshuo.site/cn/2020/10/datascience/
+https://dustincys.github.io/cn/2020/10/datascience/
 
 
 ### 树型文件夹结构举例
@@ -160,29 +160,29 @@ git init
 
 
 ## 迭代反馈
-<img src="https://cdn.jsdelivr.net/gh/dustincys/slides@images/feedback.png" style="height: 500px !important;" >
+<img src="https://media.yanshuo.site/2026-12/img-d1869a9e2eb94add4906440eb832fa8753c8b850568ddeabdca06234e2f1c21e.jpg" style="height: 500px !important;" >
 
 
 ### 此处举一个反例
-<img src="https://cdn.jsdelivr.net/gh/dustincys/slides@images/spatialinfercnv.png" style="height: 500px !important;" >
+<img src="https://media.yanshuo.site/2026-12/img-c9fb4a04285a20c1ea593164215cd105cc7498be0258346565c043be592cc20a.jpg" style="height: 500px !important;" >
 
 
 
 ## 规模化管理工具
 
-![奇异博士的传送门](https://cdn.jsdelivr.net/gh/dustincys/cn@assets/doctorstrange-drstrange.gif)
+![奇异博士的传送门](https://media.yanshuo.site/2026-11/img-16a2a05b7d06d615d6bcea2fcb901081162f4091a5c1ac8b4927bfe65e79f549.gif)
 
 数据科学杂谈之五--奇异博士的传送门：
-https://yanshuo.site/cn/2022/11/datascience/
+https://dustincys.github.io/cn/2022/11/datascience/
 
 
 
 ## 其他
 
-- 数据科学杂谈之十二--现场恢复 https://yanshuo.site/cn/2024/05/restorescene/
-- 数据科学杂谈之十一--瞬时捕捉 https://yanshuo.site/cn/2024/05/datascience/
-- 数据科学杂谈之十--算力分配 https://yanshuo.site/cn/2023/08/computing-power/
-- 数据科学杂谈之八--日程管理 https://yanshuo.site/cn/2023/04/datascience_agenda/
+- 数据科学杂谈之十二--现场恢复 https://dustincys.github.io/cn/2024/05/restorescene/
+- 数据科学杂谈之十一--瞬时捕捉 https://dustincys.github.io/cn/2024/05/datascience/
+- 数据科学杂谈之十--算力分配 https://dustincys.github.io/cn/2023/08/computing-power/
+- 数据科学杂谈之八--日程管理 https://dustincys.github.io/cn/2023/04/datascience_agenda/
 
 
 
@@ -400,7 +400,7 @@ with(mlflow_start_run(), {
 
 ### 之二：bulk-RNAseq分析
 
-![screenshort](https://cdn.jsdelivr.net/gh/dustincys/slides@images/Screenshot%202023-04-18%20at%2011.35.25.png)
+![screenshort](https://media.yanshuo.site/2026-12/img-18cdf921592431f3c2ee3ed922753028bbbd374fa8c5ea33ae0720da3e52e128.png)
 
 
 
@@ -408,9 +408,9 @@ with(mlflow_start_run(), {
 
 初砚硕
 
-[![招生](https://img.shields.io/badge/招生-进行中-green.svg)](https://dustincys.github.io/cn/2025/03/jobad/)
+[![招生](https://media.yanshuo.site/2026-12/img-86a16d1316be2079c4b43986ac2c03f679da2edf6193049268215b1bb3698624.png)](https://dustincys.github.io/cn/2025/03/jobad/)
 
-[<i class="fa-solid fa-house fa-2xs"></i>](https://yanshuo.site)
+[<i class="fa-solid fa-house fa-2xs"></i>](https://dustincys.github.io)
 [<i class="fa-brands fa-github fa-2xs"></i>](https://github.com/dustincys/)
 [<i class="fa-brands fa-twitter fa-2xs"></i>](https://twitter.com/dustin13316197)
 [<i class="fa-brands fa-weibo fa-2xs"></i>](https://www.weibo.com/chuyanshuo)
