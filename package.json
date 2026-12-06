@@ -1,0 +1,10 @@
+{
+  "name": "dustincys-slides-checks",
+  "private": true,
+  "scripts": {
+    "test": "python3 scripts/check_static.py && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

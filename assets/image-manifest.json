@@ -1,0 +1,632 @@
+{
+  "schema": 1,
+  "archive_repository": "dustincys/image-archive",
+  "proxy_verified": true,
+  "images": [
+    {
+      "original": "inline:gift.html#first-slide",
+      "files": [
+        "gift.html"
+      ],
+      "sha256": "00c6aba67936e7e19416c474c48a480eadfb6eaf24cb684136f1b30fecc2b5a9",
+      "name": "img-00c6aba67936e7e19416c474c48a480eadfb6eaf24cb684136f1b30fecc2b5a9.png",
+      "tag": "2026-12",
+      "bytes": 106742,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-00c6aba67936e7e19416c474c48a480eadfb6eaf24cb684136f1b30fecc2b5a9.png",
+      "replacement_in_content": false,
+      "reason": "Keep the existing canvas image origin; the particle demo retains its inline source"
+    },
+    {
+      "original": "https://img.shields.io/badge/招生-进行中-green.svg",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "86a16d1316be2079c4b43986ac2c03f679da2edf6193049268215b1bb3698624",
+      "name": "img-86a16d1316be2079c4b43986ac2c03f679da2edf6193049268215b1bb3698624.png",
+      "tag": "2026-12",
+      "bytes": 2319,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-86a16d1316be2079c4b43986ac2c03f679da2edf6193049268215b1bb3698624.png",
+      "original_svg_sha256": "9e63956d1b277176b292b13fba7f9b048d09ba9804ce66ae00d1346729bd10c2",
+      "conversion": "Static badge PNG variant; the current Worker does not serve SVG"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/134233agtww9t4sl9wg5ut.jpg",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "15a8b18f8e22e66e38eb6000f4644c142e8a9c28f005df1dd8643c57c1d8a43f",
+      "name": "img-15a8b18f8e22e66e38eb6000f4644c142e8a9c28f005df1dd8643c57c1d8a43f.jpg",
+      "tag": "2026-12",
+      "bytes": 34266,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-15a8b18f8e22e66e38eb6000f4644c142e8a9c28f005df1dd8643c57c1d8a43f.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/1342287r3v4r7aalavrcor.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "e0edc6b24a21d2d73734d47abb2827e14d7079ae88efe87755ad36c5e38c5c3e",
+      "name": "img-e0edc6b24a21d2d73734d47abb2827e14d7079ae88efe87755ad36c5e38c5c3e.png",
+      "tag": "2026-12",
+      "bytes": 54554,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-e0edc6b24a21d2d73734d47abb2827e14d7079ae88efe87755ad36c5e38c5c3e.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/daogenghuozhong.jpeg",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "32448ac65eca61edc77c448e457bb956dd48a3b5c3170537dd8a0b4bb0b80950",
+      "name": "img-32448ac65eca61edc77c448e457bb956dd48a3b5c3170537dd8a0b4bb0b80950.jpg",
+      "tag": "2026-12",
+      "bytes": 61434,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-32448ac65eca61edc77c448e457bb956dd48a3b5c3170537dd8a0b4bb0b80950.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/cn@assets/doctorstrange-drstrange.gif",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "16a2a05b7d06d615d6bcea2fcb901081162f4091a5c1ac8b4927bfe65e79f549",
+      "name": "img-16a2a05b7d06d615d6bcea2fcb901081162f4091a5c1ac8b4927bfe65e79f549.gif",
+      "tag": "2026-11",
+      "bytes": 3178415,
+      "content_type": "image/gif",
+      "existing": true,
+      "url": "https://media.yanshuo.site/2026-11/img-16a2a05b7d06d615d6bcea2fcb901081162f4091a5c1ac8b4927bfe65e79f549.gif"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/Screenshot%202023-04-18%20at%2011.35.25.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "18cdf921592431f3c2ee3ed922753028bbbd374fa8c5ea33ae0720da3e52e128",
+      "name": "img-18cdf921592431f3c2ee3ed922753028bbbd374fa8c5ea33ae0720da3e52e128.png",
+      "tag": "2026-12",
+      "bytes": 307041,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-18cdf921592431f3c2ee3ed922753028bbbd374fa8c5ea33ae0720da3e52e128.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/data_backup.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "db6df6e4dc94a88d60ec5c4915e603b505c6555f3b53b95a8cd4a7d28fa96d25",
+      "name": "img-db6df6e4dc94a88d60ec5c4915e603b505c6555f3b53b95a8cd4a7d28fa96d25.jpg",
+      "tag": "2026-12",
+      "bytes": 222909,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-db6df6e4dc94a88d60ec5c4915e603b505c6555f3b53b95a8cd4a7d28fa96d25.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@master/code_backup.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8",
+      "name": "img-6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8.jpg",
+      "tag": "2026-12",
+      "bytes": 221411,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/cn@assets/scheme_of_path.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "f01581d9dfcd683ddcb5083c8e9a21350633bb4166a1afe83a7a5ae5f7d1e870",
+      "name": "img-f01581d9dfcd683ddcb5083c8e9a21350633bb4166a1afe83a7a5ae5f7d1e870.png",
+      "tag": "2026-11",
+      "bytes": 72141,
+      "content_type": "image/png",
+      "existing": true,
+      "url": "https://media.yanshuo.site/2026-11/img-f01581d9dfcd683ddcb5083c8e9a21350633bb4166a1afe83a7a5ae5f7d1e870.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/feedback.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "d1869a9e2eb94add4906440eb832fa8753c8b850568ddeabdca06234e2f1c21e",
+      "name": "img-d1869a9e2eb94add4906440eb832fa8753c8b850568ddeabdca06234e2f1c21e.jpg",
+      "tag": "2026-12",
+      "bytes": 273508,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-d1869a9e2eb94add4906440eb832fa8753c8b850568ddeabdca06234e2f1c21e.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/spatialinfercnv.png",
+      "files": [
+        "data-science-engineering/markdown.md"
+      ],
+      "sha256": "c9fb4a04285a20c1ea593164215cd105cc7498be0258346565c043be592cc20a",
+      "name": "img-c9fb4a04285a20c1ea593164215cd105cc7498be0258346565c043be592cc20a.jpg",
+      "tag": "2026-12",
+      "bytes": 226251,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-c9fb4a04285a20c1ea593164215cd105cc7498be0258346565c043be592cc20a.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/emailscheme.jpg",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "ac29ac9d1ed63e6c6cf68401aef69d2195d6f5e0e6e3e9129618333fb9fb45e7",
+      "name": "img-ac29ac9d1ed63e6c6cf68401aef69d2195d6f5e0e6e3e9129618333fb9fb45e7.jpg",
+      "tag": "2026-12",
+      "bytes": 1384310,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-ac29ac9d1ed63e6c6cf68401aef69d2195d6f5e0e6e3e9129618333fb9fb45e7.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/GPT2Org@main/img/icon.png",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "246f93d914e6c6425c9a91c3b717954f2f8fc05041a1115a37bd1ced3da7cd8f",
+      "name": "img-246f93d914e6c6425c9a91c3b717954f2f8fc05041a1115a37bd1ced3da7cd8f.png",
+      "tag": "2026-12",
+      "bytes": 23014,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-246f93d914e6c6425c9a91c3b717954f2f8fc05041a1115a37bd1ced3da7cd8f.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/human_brain_vs_AI.png",
+      "files": [
+        "data-science-engineering/ailab.md"
+      ],
+      "sha256": "03435a1b3479338d88be6ac754383928d0463153a1c8e6f02402088f271be468",
+      "name": "img-03435a1b3479338d88be6ac754383928d0463153a1c8e6f02402088f271be468.png",
+      "tag": "2026-12",
+      "bytes": 1660607,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-03435a1b3479338d88be6ac754383928d0463153a1c8e6f02402088f271be468.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/AI_RAG_HUMAN_LARNING.png",
+      "files": [
+        "data-science-engineering/ailab.md"
+      ],
+      "sha256": "53a4bcb7123455b7f4afa98e04bca7837c8d7e3ca028257a75ff16115b02ace9",
+      "name": "img-53a4bcb7123455b7f4afa98e04bca7837c8d7e3ca028257a75ff16115b02ace9.png",
+      "tag": "2026-12",
+      "bytes": 1473638,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-53a4bcb7123455b7f4afa98e04bca7837c8d7e3ca028257a75ff16115b02ace9.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/data_hr.png",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "62f6bccbf49b1aa59acdc24bc4990e653d942611d5a6d1de2c4cd612da7724cd",
+      "name": "img-62f6bccbf49b1aa59acdc24bc4990e653d942611d5a6d1de2c4cd612da7724cd.png",
+      "tag": "2026-12",
+      "bytes": 2421387,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-62f6bccbf49b1aa59acdc24bc4990e653d942611d5a6d1de2c4cd612da7724cd.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/mywebsite_ads.png",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "926a4dbd12a3093de75a3f6f9a79d44677a9d00c9555085bd4d05fc4a8945785",
+      "name": "img-926a4dbd12a3093de75a3f6f9a79d44677a9d00c9555085bd4d05fc4a8945785.png",
+      "tag": "2026-12",
+      "bytes": 5105,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-926a4dbd12a3093de75a3f6f9a79d44677a9d00c9555085bd4d05fc4a8945785.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/qr_me_hit_homepage.png",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "b537cb025d30eb992060b8f7b368b9a337b9319f5fedc8b5fb9ff0b34dd31c76",
+      "name": "img-b537cb025d30eb992060b8f7b368b9a337b9319f5fedc8b5fb9ff0b34dd31c76.png",
+      "tag": "2026-12",
+      "bytes": 5091,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-b537cb025d30eb992060b8f7b368b9a337b9319f5fedc8b5fb9ff0b34dd31c76.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/qr_me_website.png",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "952826ccdaf8e1b6eae3c1e71d34f844215550c9557fd89291fcb662503ef6a5",
+      "name": "img-952826ccdaf8e1b6eae3c1e71d34f844215550c9557fd89291fcb662503ef6a5.png",
+      "tag": "2026-12",
+      "bytes": 3453,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-952826ccdaf8e1b6eae3c1e71d34f844215550c9557fd89291fcb662503ef6a5.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/human-encoder.jpg",
+      "files": [
+        "data-science-engineering/ailab.md",
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "45b32dc6f754b68868e80aa0f957cf0325434fe9b8ba754761c718c5c56c48d7",
+      "name": "img-45b32dc6f754b68868e80aa0f957cf0325434fe9b8ba754761c718c5c56c48d7.jpg",
+      "tag": "2026-12",
+      "bytes": 28175,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-45b32dc6f754b68868e80aa0f957cf0325434fe9b8ba754761c718c5c56c48d7.jpg"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/my_research_agent.png",
+      "files": [
+        "data-science-engineering/ailab.md"
+      ],
+      "sha256": "0ed04e46bac29df5430591cfbf0df257f7f9f6b98d4145726f3cc8ca1b563837",
+      "name": "img-0ed04e46bac29df5430591cfbf0df257f7f9f6b98d4145726f3cc8ca1b563837.png",
+      "tag": "2026-12",
+      "bytes": 464255,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-0ed04e46bac29df5430591cfbf0df257f7f9f6b98d4145726f3cc8ca1b563837.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/AI_in_jail.png",
+      "files": [
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "be9bcb215a965d7351c099cd378963259e1c7bbebac169dc9317814f7d3ea746",
+      "name": "img-be9bcb215a965d7351c099cd378963259e1c7bbebac169dc9317814f7d3ea746.png",
+      "tag": "2026-12",
+      "bytes": 2123766,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-be9bcb215a965d7351c099cd378963259e1c7bbebac169dc9317814f7d3ea746.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/ai_buffer.png",
+      "files": [
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "1a325b0933ab9d882b977a7daed5c00f56ee68fd9fff34e4320be31d91edb176",
+      "name": "img-1a325b0933ab9d882b977a7daed5c00f56ee68fd9fff34e4320be31d91edb176.png",
+      "tag": "2026-12",
+      "bytes": 1932631,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-1a325b0933ab9d882b977a7daed5c00f56ee68fd9fff34e4320be31d91edb176.png"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/slides@images/%E4%BA%BA%E8%84%91%E5%92%8CAI%E5%AF%B9%E6%AF%94%E5%9B%BE.png",
+      "files": [
+        "data-science-engineering/gpt2org_elfeed.md"
+      ],
+      "sha256": "888bde1e5c1a6e062bf279bb27307cf792887ba904907ee2c6c5a9cff9d1656a",
+      "name": "img-888bde1e5c1a6e062bf279bb27307cf792887ba904907ee2c6c5a9cff9d1656a.png",
+      "tag": "2026-12",
+      "bytes": 1716633,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-888bde1e5c1a6e062bf279bb27307cf792887ba904907ee2c6c5a9cff9d1656a.png"
+    },
+    {
+      "original": "repo:CN_renren.png",
+      "files": [
+        "CN_renren.png"
+      ],
+      "sha256": "d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390",
+      "name": "img-d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390.png",
+      "tag": "2026-12",
+      "bytes": 5355,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:CN_sina weibo.png",
+      "files": [
+        "CN_sina weibo.png"
+      ],
+      "sha256": "a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06",
+      "name": "img-a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06.png",
+      "tag": "2026-12",
+      "bytes": 6307,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:CN_tencent qzone.png",
+      "files": [
+        "CN_tencent qzone.png"
+      ],
+      "sha256": "dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f",
+      "name": "img-dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f.png",
+      "tag": "2026-12",
+      "bytes": 5549,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:CN_tencent wechat.png",
+      "files": [
+        "CN_tencent wechat.png"
+      ],
+      "sha256": "40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078",
+      "name": "img-40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078.png",
+      "tag": "2026-12",
+      "bytes": 5183,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:arrow_left.png",
+      "files": [
+        "arrow_left.png"
+      ],
+      "sha256": "740cf03de4ea99a42782d1f78fe86e61b49d4725cc5c02857748ecb3371ed3b4",
+      "name": "img-740cf03de4ea99a42782d1f78fe86e61b49d4725cc5c02857748ecb3371ed3b4.png",
+      "tag": "2026-12",
+      "bytes": 1096,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-740cf03de4ea99a42782d1f78fe86e61b49d4725cc5c02857748ecb3371ed3b4.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:arrow_right.png",
+      "files": [
+        "arrow_right.png"
+      ],
+      "sha256": "7c25bbd28fb4a324028c4ea67b103a3889cb68c503330fd68a9ad7231054f2de",
+      "name": "img-7c25bbd28fb4a324028c4ea67b103a3889cb68c503330fd68a9ad7231054f2de.png",
+      "tag": "2026-12",
+      "bytes": 1099,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-7c25bbd28fb4a324028c4ea67b103a3889cb68c503330fd68a9ad7231054f2de.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:clip.png",
+      "files": [
+        "clip.png"
+      ],
+      "sha256": "1cb6474a75dae3a55aeba655a42a3eb3ea0378465153008b1ab54af0e0c002b5",
+      "name": "img-1cb6474a75dae3a55aeba655a42a3eb3ea0378465153008b1ab54af0e0c002b5.png",
+      "tag": "2026-12",
+      "bytes": 2362,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-1cb6474a75dae3a55aeba655a42a3eb3ea0378465153008b1ab54af0e0c002b5.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:code_backup.png",
+      "files": [
+        "code_backup.png"
+      ],
+      "sha256": "6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8",
+      "name": "img-6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8.jpg",
+      "tag": "2026-12",
+      "bytes": 221411,
+      "content_type": "image/jpeg",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-6cf721d13b45750c704a8390796543713064ad6160aeba266dd377fbdb966db8.jpg",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:qzone.png",
+      "files": [
+        "qzone.png"
+      ],
+      "sha256": "dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f",
+      "name": "img-dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f.png",
+      "tag": "2026-12",
+      "bytes": 5549,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-dfe9c2b449029bb2a8aa44288579c0987aec9871a02c00717e94115b2edc510f.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:renren.png",
+      "files": [
+        "renren.png"
+      ],
+      "sha256": "d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390",
+      "name": "img-d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390.png",
+      "tag": "2026-12",
+      "bytes": 5355,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-d99361f0b5bc1f123a1d327caf27fd3604c5eed550a491b93fb603a79c804390.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:share_icon.png",
+      "files": [
+        "share_icon.png"
+      ],
+      "sha256": "0a3c156e06683045e01b2d062c3a854fb5278758a7d9e6936ea0a1b5ea10babf",
+      "name": "img-0a3c156e06683045e01b2d062c3a854fb5278758a7d9e6936ea0a1b5ea10babf.png",
+      "tag": "2026-12",
+      "bytes": 10806,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-0a3c156e06683045e01b2d062c3a854fb5278758a7d9e6936ea0a1b5ea10babf.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:wechat.png",
+      "files": [
+        "wechat.png"
+      ],
+      "sha256": "40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078",
+      "name": "img-40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078.png",
+      "tag": "2026-12",
+      "bytes": 5183,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-40a0e09f28a06814b5ee086ca23550200aa77a129524dd470e9fa83d04e87078.png",
+      "compatibility_file_retained": true
+    },
+    {
+      "original": "repo:weibo.png",
+      "files": [
+        "weibo.png"
+      ],
+      "sha256": "a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06",
+      "name": "img-a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06.png",
+      "tag": "2026-12",
+      "bytes": 6307,
+      "content_type": "image/png",
+      "existing": false,
+      "url": "https://media.yanshuo.site/2026-12/img-a37e85bbb9347ba1d2cd9ffcca9eed615466c1dabff777abc1f9ee8693676e06.png",
+      "compatibility_file_retained": true
+    }
+  ],
+  "unresolved": [
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/cn@assets/g2M2FIX.jpg",
+      "files": [
+        "htbrp.html"
+      ],
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "original": "https://cdn.jsdelivr.net/gh/dustincys/cn@assets/QaWFYys.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "original": "http://www.osc.riken.jp/english/activity/cage/basic/img/fig03.gif",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://www.osc.riken.jp/english/activity/cage/basic/img/fig01.gif",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://www.seq.cn/data/attachment/forum/201208/06/120712n1anhrakqnlohhva.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://upload.plob.ybzhao.com/wp-content/uploads/2011/12/PET-sequencing.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Chromatin_immunoprecipitation_sequencing.svg/400px-Chromatin_immunoprecipitation_sequencing.svg.png",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 400: Bad Request; HTTP Error 400: Bad Request"
+    },
+    {
+      "original": "http://www.51atgc.com/d/file/shiyanjishufangfa/yichuanxueshiyanjishu/ransezhimianyichendianfenxiCHiP/2011-03-10/6e615d379750556062c1226eb91db838.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://www.51atgc.com/d/file/shiyanjishufangfa/yichuanxueshiyanjishu/ransezhimianyichendianfenxiCHiP/2011-03-10/76fc0a32315ce093455d8554ea41f933.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Courtney_2008.jpg/550px-Courtney_2008.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 400: Bad Request; HTTP Error 400: Bad Request"
+    },
+    {
+      "original": "http://cshprotocols.cshlp.org/content/2010/2/pdb.prot5384/F1.large.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
+    },
+    {
+      "original": "http://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&amp;id=905272&amp;s=6&amp;r=1&amp;c=1",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
+    },
+    {
+      "original": "http://a0.att.hudong.com/21/97/01300000342361132240971585202.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 503: Service Unavailable; HTTP Error 503: Service Unavailable"
+    },
+    {
+      "original": "http://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Brief_overview_of_RRBS.jpg/375px-Brief_overview_of_RRBS.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 400: Bad Request; HTTP Error 400: Bad Request"
+    },
+    {
+      "original": "http://genome.cshlp.org/content/16/10/1299/F1.large.jpg",
+      "files": [
+        "high-throughputsequencing.html"
+      ],
+      "error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
+    }
+  ]
+}
